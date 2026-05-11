@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>飞驰人生2观后感</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a href="blog.html" class="home-icon">⌂</a>
+
+<header>
+    <nav>
+        <a href="index.html">首页</a>
+        <a href="blog.html">Blog</a>
+        <a href="hobby.html">兴趣爱好</a>
+        <a href="study.html">学习计划</a>
+        <a href="contact.html">联系方式</a>
+    </nav>
+</header>
+
+<main class="post-page">
+
+    <article class="post-article">
+
+        <p class="post-label reveal">Movie Review</p>
+
+        <h1 class="post-title reveal">飞驰人生2观后感</h1>
+
+        <p class="post-meta reveal">2025 · 生活记录 · 观影感受</p>
+
+        <div class="post-image reveal">
+            <img src="images/movie.jpg" alt="飞驰人生2电影图片">
+        </div>
+
+        <p class="reveal">
+            《飞驰人生2》是一部让我看完之后很有感触的电影。它表面上讲的是赛车，
+            但真正打动我的地方并不只是比赛本身，而是主人公在经历低谷之后，
+            依然选择重新出发的勇气。
+        </p>
+
+        <p class="reveal">
+            电影中的张驰曾经辉煌过，也失败过。他不再是那个站在顶峰的人，
+            但他心里依然没有放下对赛车的热爱。让我印象最深的是，
+            即使现实并不顺利，他还是愿意为了心中的目标再努力一次。
+            这种“不甘心”和“再试一次”的精神，是整部电影最让我共鸣的地方。
+        </p>
+
+        <p class="reveal">
+            在观看过程中，我也想到自己的学习生活。很多时候，学习并不是一件轻松的事情，
+            尤其是在面对新的知识、新的方向时，经常会遇到不理解、做不出来、
+            甚至想要放弃的时刻。但就像电影里表达的那样，
+            真正重要的不是一开始就做得多好，而是在遇到困难后还能不能继续坚持。
+        </p>
+
+        <p class="reveal">
+            这部电影也让我明白，热爱不是一句简单的口号，而是经历挫折后仍然愿意投入时间和精力。
+            无论是赛车、学习，还是未来想要坚持的方向，都需要长期的努力和不断调整。
+            只有真正行动起来，才可能离自己的目标更近一点。
+        </p>
+
+        <p class="reveal">
+            总的来说，《飞驰人生2》不仅是一部有笑点、有燃点的电影，
+            也是一部关于坚持、热爱和重新出发的作品。它让我感受到，
+            人生不一定一直顺利，但只要心中还有想追的方向，就依然可以继续向前。
+        </p>
+
+        <div class="post-quote reveal">
+            “真正的热爱，是即使跌倒过，也仍然愿意再次出发。”
+        </div>
+
+        <a href="blog.html" class="back-blog reveal">返回 Blog</a>
+
+    </article>
+
+</main>
+
+<script>
+    var reveals = document.querySelectorAll(".reveal");
+
+    function showReveal() {
+        for (var i = 0; i < reveals.length; i++) {
+            var windowHeight = window.innerHeight;
+            var elementTop = reveals[i].getBoundingClientRect().top;
+            var elementVisible = 80;
+
+            if (elementTop < windowHeight - elementVisible) {
+                reveals[i].classList.add("show");
+            }
+        }
+    }
+
+    window.addEventListener("scroll", showReveal);
+    window.addEventListener("load", showReveal);
+</script>
+
+</body>
+</html>

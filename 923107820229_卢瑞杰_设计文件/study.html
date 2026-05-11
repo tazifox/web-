@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学习计划</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a href="index.html" class="home-icon">⌂</a>
+
+<header>
+    <nav>
+		<a href="index.html">首页</a>
+        <a href="blog.html">Blog</a>
+        <a href="hobby.html">兴趣爱好</a>
+        <a href="study.html" class="active">学习计划</a>
+        <a href="contact.html">联系方式</a>
+    </nav>
+</header>
+
+<main class="plan-page">
+
+    <section class="plan-hero">
+        <p class="plan-label">Learning Roadmap</p>
+        <h1>AI 学习计划</h1>
+        <p>
+            我的目标是在 12 周内完成 AI 入门学习，从工程基础开始，
+            逐步掌握机器学习、深度学习和 PyTorch 项目开发流程，
+            最终完成 2～3 个可以展示的 AI 小项目。
+        </p>
+    </section>
+
+    <section class="progress-box">
+        <div class="progress-info">
+            <span>当前进度：第 5 周</span>
+            <span>完成度：40%</span>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+    </section>
+
+    <section class="plan-overview">
+        <div>
+            <strong>12</strong>
+            <span>周学习周期</span>
+        </div>
+        <div>
+            <strong>4</strong>
+            <span>学习阶段</span>
+        </div>
+        <div>
+            <strong>3</strong>
+            <span>项目目标</span>
+        </div>
+    </section>
+
+    <section class="plan-roadmap">
+
+        <div class="plan-item done">
+            <div class="plan-week">第 1～3 周</div>
+            <div class="plan-card">
+                <span class="status">已完成</span>
+                <h2>工程基础</h2>
+                <p>
+                    学习 Linux 命令行、Git 版本管理和 Python 基础，
+                    为后续 AI 项目开发打好环境和代码基础。
+                </p>
+                <ul>
+                    <li>掌握常用 Linux 命令和简单 Shell 脚本</li>
+                    <li>能够使用 Git 管理项目并上传 GitHub</li>
+                    <li>能够使用 Python 处理 CSV 数据并绘图</li>
+                </ul>
+                <div class="plan-tags">
+                    <span>Linux</span>
+                    <span>Git</span>
+                    <span>Python</span>
+                    <span>数据处理</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="plan-item active">
+            <div class="plan-week">第 4～6 周</div>
+            <div class="plan-card">
+                <span class="status">进行中</span>
+                <h2>机器学习基础</h2>
+                <p>
+                    当前阶段重点学习传统机器学习模型，理解分类、回归、
+                    聚类和模型评估方法，并完成基础机器学习项目。
+                </p>
+                <ul>
+                    <li>学习线性回归、逻辑回归、决策树和随机森林</li>
+                    <li>掌握 sklearn 的基本使用方法</li>
+                    <li>完成房价预测和手写数字分类小项目</li>
+                </ul>
+                <div class="plan-tags">
+                    <span>sklearn</span>
+                    <span>回归</span>
+                    <span>分类</span>
+                    <span>模型评估</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="plan-item todo">
+            <div class="plan-week">第 7～10 周</div>
+            <div class="plan-card">
+                <span class="status">未开始</span>
+                <h2>深度学习核心</h2>
+                <p>
+                    学习 PyTorch 的完整训练流程，理解神经网络、
+                    CNN 和基础 NLP 任务，具备深度学习项目实践能力。
+                </p>
+                <ul>
+                    <li>掌握 Tensor、autograd、Dataset 和 DataLoader</li>
+                    <li>能够独立编写 PyTorch 训练脚本</li>
+                    <li>完成 MNIST、CIFAR-10 或文本分类项目</li>
+                </ul>
+                <div class="plan-tags">
+                    <span>PyTorch</span>
+                    <span>CNN</span>
+                    <span>NLP</span>
+                    <span>训练流程</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="plan-item todo">
+            <div class="plan-week">第 11～12 周</div>
+            <div class="plan-card">
+                <span class="status">未开始</span>
+                <h2>进阶与项目整理</h2>
+                <p>
+                    初步了解 Transformer 的基本思想，并将前期项目整理成
+                    可以展示的作品，上传到 GitHub。
+                </p>
+                <ul>
+                    <li>理解 Attention 和 Self-Attention 的基础概念</li>
+                    <li>整理 2～3 个 AI 项目仓库</li>
+                    <li>为每个项目编写 README 和学习总结</li>
+                </ul>
+                <div class="plan-tags">
+                    <span>Transformer</span>
+                    <span>GitHub</span>
+                    <span>README</span>
+                    <span>项目展示</span>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="plan-summary">
+        <h2>最终目标</h2>
+        <p>
+            这份学习计划的重点不是只看理论，而是通过持续练习和项目实践，
+            让自己逐渐具备 AI 入门实战能力。完成计划后，我希望自己能够独立完成
+            基础机器学习和深度学习项目，并继续深入学习 Transformer、LLM 和模型部署。
+        </p>
+    </section>
+
+</main>
+
+</body>
+</html>

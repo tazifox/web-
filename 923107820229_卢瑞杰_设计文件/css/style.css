@@ -1,0 +1,862 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, "Microsoft YaHei", sans-serif;
+            color: #333;
+            background-color: #fafafa;
+            min-height: 100vh;
+            line-height: 1.8;
+        }
+		
+		
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background-image: radial-gradient(#d8d8d8 1px, transparent 1px);
+            background-size: 18px 18px;
+            opacity: 0.7;
+            z-index: -1;
+        }
+
+        .home-icon {
+            position: fixed;
+            top: 24px;
+            left: 32px;
+            font-size: 28px;
+            color: #333;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .home-icon:hover {
+            color: #6c63ff;
+        }
+
+        header {
+            position: fixed;
+            top: 22px;
+            right: 50px;
+            z-index: 10;
+        }
+
+        nav a {
+            margin-left: 22px;
+            text-decoration: none;
+            color: #777;
+            font-size: 16px;
+        }
+		
+		nav a.active {
+		    color: #000;
+		    font-weight: bold;
+		}
+
+        nav a:hover {
+            color: #000;
+        }
+
+        .index-page {
+            width: 100%;
+            padding-top: 110px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .index-content {
+            width: 680px;
+            padding: 20px;
+        }
+
+        .index-page h1 {
+            font-size: 38px;
+            margin-bottom: 22px;
+            color: #111;
+        }
+
+        .index-page h2 {
+            margin-top: 42px;
+            margin-bottom: 14px;
+            font-size: 24px;
+            color: #222;
+        }
+
+        .index-page p {
+            font-size: 17px;
+            margin-bottom: 18px;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 3px 12px;
+            margin: 4px 4px;
+            background-color: #eeeeee;
+            border-radius: 5px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .link {
+            color: #111;
+            font-weight: bold;
+            text-decoration: none;
+            border-bottom: 1px solid #111;
+        }
+
+        .link:hover {
+            color: #6c63ff;
+            border-color: #6c63ff;
+        }
+
+        .social {
+            margin-top: 50px;
+            padding-bottom: 60px;
+        }
+
+        .social a {
+            margin-right: 15px;
+            color: #222;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .social a:hover {
+            color: #6c63ff;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                right: 20px;
+            }
+
+            nav a {
+                margin-left: 12px;
+                font-size: 14px;
+            }
+
+            .home-icon {
+                left: 18px;
+                top: 18px;
+            }
+
+            .content {
+                width: 90%;
+                padding-top: 30px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+        }
+		/* 生活记录 Blog 页面 */
+		.blog-page {
+		    width: 760px;
+		    margin-left: 23%;
+		    padding-top: 150px;
+		    padding-bottom: 80px;
+		}
+		
+		.blog-heading {
+		    font-size: 36px;
+		    color: #111;
+		    margin-bottom: 40px;
+		}
+		
+		.blog-year-section {
+		    position: relative;
+		    margin-bottom: 70px;
+		}
+		
+		.blog-year {
+		    position: absolute;
+		    left: -120px;
+		    top: -20px;
+		    font-size: 86px;
+		    font-weight: bold;
+		    color: rgba(0, 0, 0, 0.06);
+		    z-index: -1;
+		}
+		
+		.blog-list {
+		    width: 100%;
+		}
+		
+		.blog-row {
+		    display: flex;
+		    align-items: baseline;
+		    justify-content: space-between;
+		    width: 100%;
+		    padding: 11px 0;
+		    text-decoration: none;
+		    color: #333;
+		}
+		
+		.blog-post-title {
+		    font-size: 21px;
+		    white-space: nowrap;
+		}
+		
+		.blog-post-date {
+		    font-size: 15px;
+		    color: #999;
+		    margin-left: 30px;
+		    white-space: nowrap;
+		}
+		
+		.blog-row:hover .blog-post-title {
+		    color: #000;
+		    text-decoration: underline;
+		}
+		
+		.blog-row:hover .blog-post-date {
+		    color: #666;
+		}
+		
+		/* Blog 时间轴页面 */
+		
+		.blog-heading {
+		    font-size: 38px;
+		    color: #111;
+		    margin-bottom: 8px;
+		}
+		
+		.blog-subtitle {
+		    color: #888;
+		    font-size: 16px;
+		    margin-bottom: 50px;
+		}
+		
+		.timeline-year {
+		    display: grid;
+		    grid-template-columns: 120px 1fr;
+		    margin-bottom: 60px;
+		}
+		
+		.year-label {
+		    font-size: 42px;
+		    font-weight: bold;
+		    color: rgba(0, 0, 0, 0.12);
+		    padding-top: 4px;
+		}
+		
+		.timeline-list {
+		    position: relative;
+		    padding-left: 34px;
+		}
+		
+		.timeline-list::before {
+		    content: "";
+		    position: absolute;
+		    left: 8px;
+		    top: 8px;
+		    bottom: 8px;
+		    width: 2px;
+		    background-color: #e1e1e1;
+		}
+		
+		.timeline-item {
+		    position: relative;
+		    display: block;
+		    text-decoration: none;
+		    color: #333;
+		    margin-bottom: 24px;
+		}
+		
+		.dot {
+		    position: absolute;
+		    left: -32px;
+		    top: 10px;
+		    width: 10px;
+		    height: 10px;
+		    background-color: #bbb;
+		    border-radius: 50%;
+		    border: 3px solid #fafafa;
+		    z-index: 2;
+		}
+		
+		.timeline-content h2 {
+		    font-size: 21px;
+		    font-weight: normal;
+		    margin-bottom: 2px;
+		}
+		
+		.timeline-content p {
+		    font-size: 14px;
+		    color: #999;
+		}
+		
+		.timeline-item:hover .dot {
+		    background-color: #333;
+		}
+		
+		.timeline-item:hover h2 {
+		    color: #000;
+		    text-decoration: underline;
+		}
+		
+		@media (max-width: 768px) {
+		    .blog-page {
+		        width: 86%;
+		        padding-top: 120px;
+		    }
+		
+		    .timeline-year {
+		        grid-template-columns: 1fr;
+		    }
+		
+		    .year-label {
+		        font-size: 50px;
+		        margin-bottom: 20px;
+		    }
+		}
+
+/* 兴趣爱好页面 */
+.hobby-page {
+    width: 680px;
+    margin-left: 28%;
+    padding-top: 140px;
+    padding-bottom: 90px;
+}
+
+.hobby-title {
+    font-size: 38px;
+    color: #111;
+    margin-bottom: 24px;
+}
+
+.hobby-text {
+    font-size: 17px;
+    color: #666;
+    line-height: 2;
+    margin-bottom: 60px;
+}
+
+.hobby-block {
+    margin-bottom: 55px;
+}
+
+.hobby-block h2 {
+    font-size: 28px;
+    color: #111;
+    margin-bottom: 30px;
+}
+
+.hobby-item {
+    margin-bottom: 34px;
+}
+
+.hobby-item h3 {
+    font-size: 22px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.hobby-item p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.9;
+    margin-bottom: 6px;
+}
+
+.hobby-item span {
+    font-size: 14px;
+    color: #999;
+}
+
+.hobby-divider {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(0, 0, 0, 0.12);
+    margin: 65px 0;
+}
+
+.song-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    color: #333;
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.song-link span {
+    font-size: 21px;
+}
+
+.song-link em {
+    font-style: normal;
+    font-size: 15px;
+    color: #999;
+}
+
+.song-link:hover span {
+    text-decoration: underline;
+    color: #000;
+}
+
+.song-link:hover em {
+    color: #666;
+}
+
+@media (max-width: 768px) {
+    .hobby-page {
+        width: 86%;
+        margin: 0 auto;
+        padding-top: 120px;
+    }
+
+    .song-link {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .song-link em {
+        margin-top: 4px;
+    }
+}
+
+/* 学习计划页面 */
+.plan-page {
+    width: 860px;
+    margin-left: 22%;
+    padding-top: 135px;
+    padding-bottom: 90px;
+}
+
+.plan-hero {
+    margin-bottom: 42px;
+}
+
+.plan-label {
+    font-size: 14px;
+    color: #999;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.plan-hero h1 {
+    font-size: 44px;
+    color: #111;
+    margin-bottom: 22px;
+}
+
+.plan-hero p {
+    font-size: 17px;
+    color: #666;
+    line-height: 2;
+}
+
+.progress-box {
+    margin: 45px 0 55px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: rgba(0, 0, 0, 0.08);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 40%;
+    height: 100%;
+    background-color: #333;
+    border-radius: 20px;
+}
+
+.plan-overview {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 75px;
+}
+
+.plan-overview div {
+    padding: 24px 22px;
+    background-color: rgba(255, 255, 255, 0.45);
+    border-left: 3px solid rgba(0, 0, 0, 0.14);
+}
+
+.plan-overview strong {
+    display: block;
+    font-size: 36px;
+    color: #111;
+    margin-bottom: 8px;
+}
+
+.plan-overview span {
+    font-size: 15px;
+    color: #777;
+}
+
+.plan-roadmap {
+    position: relative;
+    margin-bottom: 75px;
+}
+
+.plan-roadmap::before {
+    content: "";
+    position: absolute;
+    left: 125px;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background-color: rgba(0, 0, 0, 0.14);
+}
+
+.plan-item {
+    display: grid;
+    grid-template-columns: 105px 1fr;
+    gap: 48px;
+    position: relative;
+    margin-bottom: 55px;
+}
+
+.plan-week {
+    text-align: right;
+    font-size: 15px;
+    color: #999;
+    padding-top: 18px;
+}
+
+.plan-card {
+    position: relative;
+    padding: 24px 28px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-left: 3px solid rgba(0, 0, 0, 0.12);
+}
+
+.plan-card::before {
+    content: "";
+    position: absolute;
+    left: -63px;
+    top: 26px;
+    width: 12px;
+    height: 12px;
+    background-color: #bbb;
+    border-radius: 50%;
+    border: 4px solid #fafafa;
+    z-index: 2;
+}
+
+.plan-item.done .plan-card::before {
+    background-color: #777;
+}
+
+.plan-item.active .plan-card {
+    border-left-color: #111;
+    background-color: rgba(255, 255, 255, 0.72);
+}
+
+.plan-item.active .plan-card::before {
+    background-color: #111;
+}
+
+.plan-item.todo {
+    opacity: 0.72;
+}
+
+.status {
+    display: inline-block;
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.plan-item.active .status {
+    color: #111;
+    font-weight: bold;
+}
+
+.plan-card h2 {
+    font-size: 27px;
+    color: #111;
+    margin-bottom: 12px;
+}
+
+.plan-card p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.9;
+    margin-bottom: 14px;
+}
+
+.plan-card ul {
+    padding-left: 18px;
+    margin-bottom: 15px;
+}
+
+.plan-card li {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.9;
+}
+
+.plan-tags {
+    margin-top: 14px;
+}
+
+.plan-tags span {
+    display: inline-block;
+    padding: 4px 11px;
+    margin: 5px 6px 5px 0;
+    background-color: rgba(0, 0, 0, 0.06);
+    color: #666;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.plan-summary {
+    padding-top: 42px;
+    border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.plan-summary h2 {
+    font-size: 28px;
+    color: #111;
+    margin-bottom: 20px;
+}
+
+.plan-summary p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.95;
+}
+
+@media (max-width: 768px) {
+    .plan-page {
+        width: 86%;
+        margin: 0 auto;
+        padding-top: 120px;
+    }
+
+    .plan-overview {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-info {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .plan-roadmap::before {
+        left: 0;
+    }
+
+    .plan-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-left: 26px;
+    }
+
+    .plan-week {
+        text-align: left;
+    }
+
+    .plan-card::before {
+        left: -34px;
+    }
+}
+
+/* 联系方式页面 */
+.contact-page {
+    width: 720px;
+    margin-left: 28%;
+    padding-top: 140px;
+    padding-bottom: 90px;
+}
+
+.contact-hero {
+    margin-bottom: 50px;
+}
+
+.contact-label {
+    font-size: 14px;
+    color: #999;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.contact-hero h1 {
+    font-size: 42px;
+    color: #111;
+    margin-bottom: 22px;
+}
+
+.contact-hero p {
+    font-size: 17px;
+    color: #666;
+    line-height: 2;
+}
+
+.contact-card {
+    border-top: 1px solid rgba(0, 0, 0, 0.12);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+    margin-bottom: 60px;
+}
+
+.contact-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+}
+
+.contact-name {
+    font-size: 18px;
+    color: #222;
+}
+
+.contact-item span,
+.contact-item a {
+    font-size: 16px;
+    color: #666;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    color: #111;
+    text-decoration: underline;
+}
+
+.contact-message {
+    padding-top: 5px;
+}
+
+.contact-message h2 {
+    font-size: 28px;
+    color: #111;
+    margin-bottom: 20px;
+}
+
+.contact-message p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.95;
+}
+
+@media (max-width: 768px) {
+    .contact-page {
+        width: 86%;
+        margin: 0 auto;
+        padding-top: 120px;
+    }
+
+    .contact-item {
+        flex-direction: column;
+        gap: 6px;
+    }
+}
+
+/* 文章详情页 */
+.post-page {
+    width: 720px;
+    margin-left: 28%;
+    padding-top: 140px;
+    padding-bottom: 90px;
+}
+
+.post-label {
+    font-size: 14px;
+    color: #999;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.post-title {
+    font-size: 42px;
+    color: #111;
+    margin-bottom: 12px;
+}
+
+.post-meta {
+    font-size: 15px;
+    color: #999;
+    margin-bottom: 42px;
+}
+
+.post-image {
+    width: 100%;
+    height: 380px;
+    margin-bottom: 45px;
+    background-color: rgba(0, 0, 0, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.post-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.post-article p {
+    font-size: 17px;
+    color: #666;
+    line-height: 2;
+    margin-bottom: 24px;
+}
+
+.post-quote {
+    margin: 50px 0;
+    padding: 24px 28px;
+    border-left: 3px solid #333;
+    background-color: rgba(255, 255, 255, 0.45);
+    font-size: 18px;
+    color: #333;
+    line-height: 1.9;
+}
+
+.back-blog {
+    display: inline-block;
+    margin-top: 20px;
+    color: #333;
+    text-decoration: none;
+    border-bottom: 1px solid #333;
+}
+
+.back-blog:hover {
+    color: #000;
+}
+
+@media (max-width: 768px) {
+    .post-page {
+        width: 86%;
+        margin: 0 auto;
+        padding-top: 120px;
+    }
+
+    .post-title {
+        font-size: 34px;
+    }
+
+    .post-image {
+        height: 230px;
+    }
+}
+
+
